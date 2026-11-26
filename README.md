@@ -1,4 +1,4 @@
-
+<img width="1920" height="1080" alt="Screenshot (535)" src="https://github.com/user-attachments/assets/fd152e6b-3494-4afa-888f-321352ccc8b1" /><img width="1906" height="920" alt="Screenshot 2025-11-21 220619" src="https://github.com/user-attachments/assets/156eec1b-2b7f-49ed-b8f0-fb4a465f6262" />
 # 🎬 Movie Recommendation System
 
 ## 📌 Project Overview
@@ -88,35 +88,43 @@ https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
 
 ### Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page](screensho<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/b4070cc0-2735-419a-8ab5-8159248c127d" />
 
 ### User and Admin Selection
 
-![Role Selection](screenshots/role-selection.png)
+![Role Selection](screenshots/role<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/40f0fcfb-4d48-452c-9c95-f675c69f6d3f" />
+-selection.png)
 
 ### Sign In Page
 
-![Sign In](screenshots/sign-in.png)
+![Sign In](screenshots/<img width="1920" height="1080" alt="Screenshot (538)" src="https://github.com/user-attachments/assets/fcf7379f-585c-4b84-8be3-a6ab40f2396c" />
+sign-in.png)
 
 ### Sign Up Page
 
-![Sign Up](screenshots/sign-up.png)
+![Sign Up](screenshots/si<img width="1920" height="1080" alt="Screenshot (537)" src="https://github.com/user-attachments/assets/35e0c54c-42e9-48ae-a423-e977747a1b35" />
+gn-up.png)
 
 ### Admin Login Interface
 
-![Admin Login](screenshots/admin-login.png)
+![Admin Login](screenshots/<img width="1920" height="1080" alt="Screenshot (533)" src="https://github.com/user-attachments/assets/432b1480-d872-49a4-b645-b364f362b5af" />
+<img width="1920" height="1080" alt="Screenshot (534)" src="https://github.com/user-attachments/assets/83bb29ff-ae7a-483d-a52f-5f87560d97a2" />
+admin-login.png)
 
 ### Movie Recommendation Page
 
-![Movie Recommendations](screenshots/movie-recommendations.png)
+![Movie Recommendations](screenshot![Uploading Screenshot (533).png…]()
+s/movie-recommendations.png)
 
 ### Movie Browsing
 
-![Movie Browsing](screenshots/movie-browsing.png)
+![Movie Browsing](screenshot<img width="1906" height="920" alt="Screenshot 2025-11-21 220619" src="https://github.com/user-attachments/assets/af52b76d-e53d-43b4-8dd0-7510d71941a4" />
+s/movie-browsing.png)
 
 ### Logout Page
 
-![Logout Page](screenshots/logout.png)
+![Logout Page](screen<img width="1920" height="1080" alt="Screenshot (535)" src="https://github.com/user-attachments/assets/c20e25da-1398-4cad-bce8-b19c955de3be" />
+shots/logout.png)
 
 ## 📂 Project Structure
 

@@ -93,7 +93,7 @@ shots/home.png)
 
 ### User and Admin Selection
 
-![Role Selection](screen<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/7a647080-9d1f-4000-b8c5-72343c66ce5f" />
+![Role Selection](screen<img width="1920" height="1080" alt="Screenshot (534)" src="https://github.com/user-attachments/assets/7893e435-fa23-4a0d-890b-2a0ed84d737c" />
 shots/role-selection.png)
 
 ### Sign In Page
@@ -108,8 +108,8 @@ shots/sign-up.png)
 
 ### Admin Login Interface
 
-![Admin Login](scree<img width="1920" height="1080" alt="Screenshot (534)" src="https://github.com/user-attachments/assets/376a10ad-23ba-4730-a1f6-124a3ca0b4d4" />
-nshots/admin-login.png)
+![Admin Login](scre<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/5106d9ba-1b4e-44de-ba05-d6c720c61b7b" />
+enshots/admin-login.png)
 
 ### Movie Recommendation Page
 

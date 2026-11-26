@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot (535)" src="https://github.com/user-attachments/assets/fd152e6b-3494-4afa-888f-321352ccc8b1" /><img width="1906" height="920" alt="Screenshot 2025-11-21 220619" src="https://github.com/user-attachments/assets/156eec1b-2b7f-49ed-b8f0-fb4a465f6262" />
+
 # 🎬 Movie Recommendation System
 
 ## 📌 Project Overview
@@ -88,42 +88,42 @@ https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
 
 ### Home Page
 
-![Home Page](screensho<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/b4070cc0-2735-419a-8ab5-8159248c127d" />
+![Home Page](screen<img width="1920" height="1080" alt="Screenshot (532)" src="https://github.com/user-attachments/assets/d5c561d8-fdfb-40ff-9176-37e73153f589" />
+shots/home.png)
 
 ### User and Admin Selection
 
-![Role Selection](screenshots/role<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/40f0fcfb-4d48-452c-9c95-f675c69f6d3f" />
--selection.png)
+![Role Selection](screen<img width="1920" height="1080" alt="Screenshot (536)" src="https://github.com/user-attachments/assets/7a647080-9d1f-4000-b8c5-72343c66ce5f" />
+shots/role-selection.png)
 
 ### Sign In Page
 
-![Sign In](screenshots/<img width="1920" height="1080" alt="Screenshot (538)" src="https://github.com/user-attachments/assets/fcf7379f-585c-4b84-8be3-a6ab40f2396c" />
-sign-in.png)
+![Sign In](scre<img width="1920" height="1080" alt="Screenshot (538)" src="https://github.com/user-attachments/assets/d0b88fe6-e605-4665-9ade-4d54493f1697" />
+enshots/sign-in.png)
 
 ### Sign Up Page
 
-![Sign Up](screenshots/si<img width="1920" height="1080" alt="Screenshot (537)" src="https://github.com/user-attachments/assets/35e0c54c-42e9-48ae-a423-e977747a1b35" />
-gn-up.png)
+![Sign Up](screen<img width="1920" height="1080" alt="Screenshot (537)" src="https://github.com/user-attachments/assets/bb385a84-c0ee-4658-b90f-3d70c6837122" />
+shots/sign-up.png)
 
 ### Admin Login Interface
 
-![Admin Login](screenshots/<img width="1920" height="1080" alt="Screenshot (533)" src="https://github.com/user-attachments/assets/432b1480-d872-49a4-b645-b364f362b5af" />
-<img width="1920" height="1080" alt="Screenshot (534)" src="https://github.com/user-attachments/assets/83bb29ff-ae7a-483d-a52f-5f87560d97a2" />
-admin-login.png)
+![Admin Login](scree<img width="1920" height="1080" alt="Screenshot (534)" src="https://github.com/user-attachments/assets/376a10ad-23ba-4730-a1f6-124a3ca0b4d4" />
+nshots/admin-login.png)
 
 ### Movie Recommendation Page
 
-![Movie Recommendations](screenshot![Uploading Screenshot (533).png…]()
-s/movie-recommendations.png)
+![Movie Recommendations](scree<img width="1920" height="1080" alt="Screenshot (533)" src="https://github.com/user-attachments/assets/a2ad6bb8-a7d1-4084-99c8-080bf128777f" />
+nshots/movie-recommendations.png)
 
 ### Movie Browsing
 
-![Movie Browsing](screenshot<img width="1906" height="920" alt="Screenshot 2025-11-21 220619" src="https://github.com/user-attachments/assets/af52b76d-e53d-43b4-8dd0-7510d71941a4" />
-s/movie-browsing.png)
+![Movie Browsing](screen<img width="1906" height="920" alt="Screenshot 2025-11-21 220619" src="https://github.com/user-attachments/assets/a1629c8d-5de5-43d8-b614-41e92394b106" />
+shots/movie-browsing.png)
 
 ### Logout Page
 
-![Logout Page](screen<img width="1920" height="1080" alt="Screenshot (535)" src="https://github.com/user-attachments/assets/c20e25da-1398-4cad-bce8-b19c955de3be" />
+![Logout Page](screen<img width="1920" height="1080" alt="Screenshot (535)" src="https://github.com/user-attachments/assets/edb4e8ff-5af4-44b9-8f46-393452fd596a" />
 shots/logout.png)
 
 ## 📂 Project Structure
